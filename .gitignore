@@ -1,0 +1,22 @@
+# Local virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local secrets & environment configs
+config/env.yaml
+config/env.local.yaml
+config/env.prod.yaml
+.env
+.fb-profile/
+*.storage.json
+
+# Recorded demo videos & test outputs
+videos/
+results/
+*.webm
+*.png
+log.html
+output.xml
+report.html
+playwright-log.txt
